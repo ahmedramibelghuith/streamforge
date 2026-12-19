@@ -2,7 +2,7 @@
 
 # StreamForge
 
-### Real-Time Product Intelligence Pipeline
+### Jira & Confluence Data Pipeline with Kafka, Spark, and AWS S3
 
 **Product events → trusted lakehouse data → team-level insights**
 
